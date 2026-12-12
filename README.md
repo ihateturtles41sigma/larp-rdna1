@@ -14,13 +14,9 @@ Runs **[LARP](https://gtahub.st)** on older D3D12 SM 6.6 GPUs that lack **hardwa
 
 ---
 
-## Latest Release — `v0.1.0-rdna1` (Experimental)
+## Latest Release — `v0.2.0-rdna1` (Experimental)
 
-- **Download:** Grab **`larp-rdna1-v0.1.0.zip`** from [**Releases**](https://github.com).
-- **What's Inside:**
-  - Pre-compiled `larp.exe` (`v0.1.0-rdna1`) with compute mesh-shader emulation, Wave64 -> Wave32 partitioning, and RDNA 1 barrier/sync workarounds.
-  - Bundled **Microsoft DirectX 12 Agility SDK 1.616** (`D3D12\D3D12Core.dll` + `d3d12SDKLayers.dll`) out of the box.
-  - Hardware-validated `rdna1_mesh_fallback_repro` diagnostic test (verified on **AMD Radeon RX 5700 XT** with D3D12 Debug Layer + DRED enabled, zero errors).
+- **Download:** Grab **`larp-rdna1-v0.2.0.zip`** from [**Releases**
 
 ---
 
