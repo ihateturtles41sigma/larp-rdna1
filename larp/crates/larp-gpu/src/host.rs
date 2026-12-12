@@ -20543,3 +20543,6 @@ mod fault_address_tests {
         assert_eq!(fault_in(va, source), " (fault at source +0x40000)");
     }
 }
+
+#[cfg(all(test, feature = "diagnostics"))]
+pub(crate) mod sync_repro;
