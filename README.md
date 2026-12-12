@@ -1,4 +1,4 @@
-# larp-nomesh-patch
+# CLAUDE THEFT AUTO LARP-RDNA1
 
 > **Formerly `darner-nomesh-patch`** — renamed to reflect our active upstream target **[LARP](https://git.gtahub.st/gamingwithhomie69/larp)**. Old links redirect here automatically.
 
