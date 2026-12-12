@@ -1,6 +1,6 @@
 # CLAUDE THEFT AUTO LARP-RDNA1
 
-> **Formerly `darner-nomesh-patch`** — renamed to reflect our active upstream target **[LARP](https://git.gtahub.st/gamingwithhomie69/larp)**. Old links redirect here automatically.
+> **Formerly `larp-myrdna0.6`** — renamed to reflect our active upstream target **[LARP](https://git.gtahub.st/gamingwithhomie69/larp)**. Old links redirect here automatically.
 
 Runs **[LARP](https://git.gtahub.st/gamingwithhomie69/larp)** on older D3D12 SM 6.6 GPUs that lack **hardware Mesh Shaders**, **`SV_Barycentrics`**, or **hardware Ray Tracing (DXR Tier 1.1)** — such as **NVIDIA Volta (Tesla V100 / Titan V)**, **NVIDIA Pascal (GTX 10xx)**, and *(experimentally)* **AMD RDNA 1 (RX 5000)**.
 
