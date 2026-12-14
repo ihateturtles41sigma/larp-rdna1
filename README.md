@@ -14,9 +14,9 @@ Runs **[LARP](https://gtahub.st)** on older D3D12 SM 6.6 GPUs that lack **hardwa
 
 ---
 
-## Latest Release — `v0.3.0-rdna1`
+## Latest Release — `v0.4.0-rdna1`
 
-- **Download:** Grab **`larp-rdna1-v0.3.0.zip`** from [**Releases**]
+- **Download:** Grab **`larp-rdna1-v0.4.0.zip`** from [**Releases**]
 NOW
 ---
 
