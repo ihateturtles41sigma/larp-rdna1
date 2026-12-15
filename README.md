@@ -44,7 +44,7 @@ Tested on **RX 5700 XT 8 GB** (`v0.4.0-rdna1`) with clean indoor/outdoor lightin
 
 ## Quick Start (No Compiling Required)
 
-1. Grab **`larp-rdna1-v0.1.0.zip`** from your repository's **Releases** tab on the right sidebar.
+1. Grab **`larp-rdna1-v0.4.0.zip`** from your repository's **Releases** tab on the right sidebar.
 2. Unpack the archive into a clean directory (such as `D:\larp-rdna1\`) while keeping `larp.exe` and the `D3D12\` subfolder side by side.
 3. Install the **Microsoft Visual C++ 2015–2022 Redistributable (x64)** if your system does not already have it.
 4. Launch the executable from PowerShell pointing to your title binary:
