@@ -28,7 +28,7 @@ Tested on **RX 5700 XT 8 GB** (`v0.4.0-rdna1`) with clean indoor/outdoor lightin
 - **Shader Warmup:** Leave **Lazy Pipeline Compilation OFF** on first launch and let the full initial pipeline cache finish (~30–40 min once, ~1 min startup after) so driving doesn't stutter.
 
 ```powershell
-.\Launch-LARP-NoMesh.ps1 -GameExe "C:\Games\Grand Theft Auto VI\game\game_scarlett_master.exe" -Console series-s -StreamBudget 5500 -Resolution 1920x1080 -ShadowMode far -DisplayMode borderless
+.\Launch-LARP-NoMesh.ps1 -GameExe "C:\Where\Your\GameFolderIs\game_scarlett_master.exe" -Console series-s -StreamBudget 5500 -Resolution 1920x1080 -ShadowMode far -DisplayMode borderless
 ```
 
 
