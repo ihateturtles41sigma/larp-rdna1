@@ -14,9 +14,13 @@ Runs **[LARP](https://gtahub.st)** on older D3D12 SM 6.6 GPUs that lack **hardwa
 
 ---
 
-## Latest Release — `v0.4.0-rdna1`
+## Latest Release — `v0.5.0-rdna1`
 
-- **Download:** Grab **`larp-rdna1-v0.4.0.zip`** from [**Releases**](https://github.com/ihateturtles41sigma/larp-rdna1/releases). NOW
+- **Download:** Grab **`larp-rdna1-v0.5.0.zip`** from [**Releases**](https://github.com/ihateturtles41sigma/larp-rdna1/releases).
+
+### Pre-release — `v0.5.5-rdna1`
+
+- **Try it early:** Grab **`larp-rdna1-v0.5.5.zip`** from [**Releases**](https://github.com/ihateturtles41sigma/larp-rdna1/releases). Pre-releases may be less stable, so use `v0.5.0` if you hit problems.
 
 ---
 ### Verified RX 5700 XT Preset (~23–25 Native FPS / 46–50 FPS with 2x FG)
@@ -44,7 +48,7 @@ Tested on **RX 5700 XT 8 GB** (`v0.4.0-rdna1`) with clean indoor/outdoor lightin
 
 ## Quick Start (No Compiling Required)
 
-1. Grab **`larp-rdna1-v0.4.0.zip`** from the [**Releases**](https://github.com/ihateturtles41sigma/larp-rdna1/releases) page.
+1. Grab **`larp-rdna1-v0.5.0.zip`** from the [**Releases**](https://github.com/ihateturtles41sigma/larp-rdna1/releases) page.
 2. Unpack the archive into a clean directory (such as `D:\larp-rdna1\`) while keeping `larp.exe` and the `D3D12\` subfolder side by side.
 3. Install the **Microsoft Visual C++ 2015–2022 Redistributable (x64)** if your system does not already have it.
 4. Launch the executable from PowerShell pointing to your title binary:
