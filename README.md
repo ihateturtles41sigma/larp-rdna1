@@ -16,25 +16,11 @@ Runs **[LARP](https://gtahub.st)** on older D3D12 SM 6.6 GPUs that lack **hardwa
 
 ## Latest Release — `v0.5.0-rdna1`
 
-- **Download:** Grab **`larp-rdna1-v0.5.0.zip`** from [**Releases**](https://github.com/ihateturtles41sigma/larp-rdna1/releases).
+- **Download:** Grab **`larp-rdna1-v0.5.0.zip`** from [**Releases**](https://github.com/ihateturtles41sigma/larp-rdna1/releases), NOW.
 
 ### Pre-release — `v0.5.5-rdna1`
 
 - **Try it early:** Grab **`larp-rdna1-v0.5.5.zip`** from [**Releases**](https://github.com/ihateturtles41sigma/larp-rdna1/releases). Pre-releases may be less stable, so use `v0.5.0` if you hit problems.
-
----
-### Verified RX 5700 XT Preset (~23–25 Native FPS / 46–50 FPS with 2x FG)
-Tested on **RX 5700 XT 8 GB** (`v0.4.0-rdna1`) with clean indoor/outdoor lighting and zero crashes (credit: `@3035444613a-cmyk`):
-
-- **Resolution & Upscaler:** `1920x1080` output with **FSR Quality** (`720p` internal render) + **2x Frame Generation** (`FSR` provider in `F10` menu).
-- **Stream Budget:** `5500` (for 8 GB cards; use `3500`–`4000` on 6 GB cards like RX 5600 XT).
-- **Shadow Mode:** `-ShadowMode far` (skips distant mesh-emulated shadows for a big FPS boost while driving).
-- **Shader Warmup:** Leave **Lazy Pipeline Compilation OFF** on first launch and let the full initial pipeline cache finish (~30–40 min once, ~1 min startup after) so driving doesn't stutter.
-
-```powershell
-.\Launch-LARP-NoMesh.ps1 -GameExe "C:\Where\Your\GameFolderIs\game_scarlett_master.exe" -Console series-s -StreamBudget 5500 -Resolution 1920x1080 -ShadowMode far -DisplayMode borderless
-```
-
 
 ---
 
